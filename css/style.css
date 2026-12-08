@@ -73,6 +73,10 @@ a, a:checked, a:after, a:active {
     .html {
         background-color: rgb(151, 80, 47);
     }
+
+    .sql {
+        background-color: rgb(179, 40, 179);
+    }
 }
 
 @media only screen and (max-width: 1000px) {

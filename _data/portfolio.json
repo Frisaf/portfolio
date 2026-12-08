@@ -12,13 +12,13 @@
             "description": "A website displaying random dishes for my family in the very common event that we do not know what to eat for lunch or dinner.",
             "repo": "https://github.com/Frisaf/matlista",
             "link": "https://matlista.onrender.com/about",
-            "langs": ["JavaScript", "HTML", "CSS"]
+            "langs": ["JavaScript", "HTML", "CSS", "SQL"]
         },
         {
             "name": "Matlista Python (Food List Python)",
             "description": "A terminal program for displaying random dishes. It is a non graphical version of my Food List project on the web.",
             "repo": "https://github.com/Frisaf/matlista_python/tree/main",
-            "langs": ["Python"]
+            "langs": ["Python", "SQL"]
         },
         {
             "name": "Dungeon Domain",

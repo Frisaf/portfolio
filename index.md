@@ -20,6 +20,8 @@ summaryImage: "/img/ash.jpg"
                         <p class="css">{{ lang }}</p>
                     {%- elif lang == "Python" -%}
                         <p class="py">{{ lang }}</p>
+                    {%- elif lang == "SQL" -%}
+                        <p class="sql">{{ lang }}</p>
                     {%- endif -%}
                 {%- endfor -%}
             </div>
