@@ -1,0 +1,38 @@
+{
+    "projects": [
+        {
+            "name": "Väkst!",
+            "description": "A wave based 2D platformer shooter game where you attack the enemies with your own life energy in order to grow bigger and stronger.",
+            "repo": "https://github.com/Frisaf/Project-Tree",
+            "link": "https://frisaf.github.io/Project-Tree/",
+            "langs": ["JavaScript"]
+        },
+        {
+            "name": "Matlista (Food List)",
+            "description": "A website displaying random dishes for my family in the very common event that we do not know what to eat for lunch or dinner.",
+            "repo": "https://github.com/Frisaf/matlista",
+            "link": "https://matlista.onrender.com/about",
+            "langs": ["JavaScript", "HTML", "CSS"]
+        },
+        {
+            "name": "Matlista Python (Food List Python)",
+            "description": "A terminal program for displaying random dishes. It is a non graphical version of my Food List project on the web.",
+            "repo": "https://github.com/Frisaf/matlista_python/tree/main",
+            "langs": ["Python"]
+        },
+        {
+            "name": "Dungeon Domain",
+            "description": "A website with session notes and player information for my Dungeons & Dragons campaign.",
+            "repo": "https://github.com/Frisaf/dungeon-domain",
+            "link": "https://dungeondomain.netlify.app/",
+            "langs": ["JavaScript", "HTML", "CSS"]
+        },
+        {
+            "name": "Money Glitch",
+            "description": "A clicker game with the sole purpose of earning more money.",
+            "repo": "https://github.com/Frisaf/clicker",
+            "link": "https://frisaf.github.io/clicker/",
+            "langs": ["JavaScript", "HTML", "CSS"]
+        }
+    ]
+}
