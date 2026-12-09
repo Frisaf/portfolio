@@ -1,7 +1,7 @@
 ---
 layout: layout.html
 title: Home
-summary: Hello! My name is Ash and I am a student at NTI gymnasiet Umeå where I study TE4 with a focus on game development. You should check out my <a href="https://www.linkedin.com/in/ash-s%C3%A4fsten-054208450/">LinkedIn</a>!
+summary: Hello! My name is Ash Säfsten and I am a student at NTI gymnasiet Umeå where I study TE4 with a focus on game development. You should check out my <a href="https://www.linkedin.com/in/ash-s%C3%A4fsten-054208450/">LinkedIn</a>!
 summaryImage: "/img/ash.jpg"
 ---
 
